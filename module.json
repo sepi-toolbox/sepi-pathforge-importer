@@ -1,0 +1,66 @@
+{
+ "id": "sepi-pathforge-importer",
+ "title": "Sepi's Pathforge Importer",
+ "description": "Pathforge(pathforge.kr)와 Foundry 사이에서 캐릭터를 가져오고 내보냅니다. MrPrimate의 Pathmuncher 2.1.0(MIT)을 바탕으로 만들었습니다.",
+ "version": "1.0.0",
+ "license": "LICENSE.md",
+ "authors": [
+  {
+   "name": "Sepi"
+  },
+  {
+   "name": "MrPrimate (Pathmuncher)",
+   "url": "https://github.com/mrprimate/pathmuncher"
+  }
+ ],
+ "compatibility": {
+  "minimum": "14",
+  "verified": "14.370"
+ },
+ "relationships": {
+  "systems": [
+   {
+    "id": "pf2e",
+    "type": "system",
+    "compatibility": {
+     "minimum": "8.0.0",
+     "verified": "8.7.1"
+    }
+   }
+  ],
+  "recommends": [
+   {
+    "id": "sepi-fvtt-system-translation",
+    "type": "module",
+    "reason": "Foundry 기본 화면까지 한국어로 바꿉니다."
+   },
+   {
+    "id": "sepi-pf2e-pathforge-translation",
+    "type": "module",
+    "reason": "캐릭터가 한국어로 들어갑니다."
+   }
+  ]
+ },
+ "esmodules": [
+  "src/module.js"
+ ],
+ "styles": [
+  "css/default.css"
+ ],
+ "languages": [
+  {
+   "lang": "ko",
+   "name": "한국어",
+   "path": "lang/ko.json"
+  },
+  {
+   "lang": "en",
+   "name": "English",
+   "path": "lang/en.json"
+  }
+ ],
+ "socket": true,
+ "url": "https://github.com/sepi-toolbox/sepi-pathforge-importer",
+ "manifest": "https://github.com/sepi-toolbox/sepi-pathforge-importer/releases/latest/download/module.json",
+ "download": "https://github.com/sepi-toolbox/sepi-pathforge-importer/releases/download/v1.0.0/sepi-pathforge-importer.zip"
+}
